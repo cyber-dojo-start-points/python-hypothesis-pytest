@@ -1,11 +1,11 @@
 {
-  "display_name": "Python 3.15.1, hypothesis 6.170.28",
+  "display_name": "Python 3.15.1, pytest-hypothesis 6.170.28",
   "language": [
     "Python",
     "3.15.1"
   ],
   "test_framework": [
-    "hypothesis",
+    "pytest-hypothesis",
     "6.170.28"
   ],
   "image_name": "ghcr.io/cyber-dojo-languages/python_hypothesis:062064c@sha256:6d3bbc5cc66e55f88a019ff9302a2080875e29f78ed53d54176e317bc2953daa",
