@@ -1,14 +1,14 @@
 {
-  "display_name": "Python 3.15.1, pytest-hypothesis 6.170.32",
+  "display_name": "Python 3.15.1, pytest-hypothesis 6.173.3",
   "language": [
     "Python",
     "3.15.1"
   ],
   "test_framework": [
     "pytest-hypothesis",
-    "6.170.32"
+    "6.173.3"
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/python_hypothesis:e2c1b50@sha256:ed8db94bbd91ede9b432181f7b46fb1276db5710a70d5b08be48992a5aca4057",
+  "image_name": "ghcr.io/cyber-dojo-languages/python_hypothesis:e2c1b50@sha256:4eda5a73338e998688fb1cca4861baf46c445eca00b1e7adcabc72e1af9ec51b",
   "visible_filenames": [
     "test_hiker.py",
     "hiker.py",
